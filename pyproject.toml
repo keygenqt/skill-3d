@@ -1,0 +1,8 @@
+[project]
+name = "skill-3d"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "Vitaliy Zarubin", email = "keygenqt@gmail.com" }]
+requires-python = ">=3.13"
+dependencies = ["build123d>=0.13.0", "ocp-vscode>=4.3.0"]
